@@ -1,0 +1,1 @@
+May 2021: @Santha-SGC carried out a similarity search on the initial molecules in CNP1-PKIS-5 in order to identify the groups working on the most relevant chemistry. He posted these [here](https://github.com/StructuralGenomicsConsortium/CNP1-PKIS-5/blob/master/Chemical%20Landscape/Indoloquinolines%20Synthesis%20Search%20May%202021.pptx).
